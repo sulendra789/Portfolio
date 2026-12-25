@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indu Bhushan — Digital Marketer &amp; CSE Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Indu Bhushan — Aspiring Digital Marketer and Diploma in Computer Science &amp; Engineering student passionate about building brands and digital experiences."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Indu Bhushan home">
+        <span class="brand-mark" id="brandInitials">IB</span>
+        <span class="brand-text" id="brandName">Indu Bhushan</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#add-section" class="nav-add-link" data-edit-only>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          Add New
+        </a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="visitorToggle"
+          type="button"
+          title="Toggle Visitor View (hide or show editing tools)"
+          aria-label="Toggle Visitor View"
+        >
+          <svg id="visitorIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          title="Toggle dark mode"
+          aria-label="Toggle dark mode"
+        >
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm nav-cv" id="navCvBtn" href="assets/Indu-Bhushan-CV.pdf" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          CV
+        </a>
+
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-shape" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill" id="heroAvailability">
+            <span class="status-dot"></span>
+            <span>Open to Internships &amp; Entry-Level Roles</span>
+          </div>
+
+          <h1 class="hero-title" id="heroName">Indu Bhushan</h1>
+          <p class="hero-subtitle">
+            <span id="heroRole">Aspiring Digital Marketer</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span id="heroTagline">Diploma in CSE Student · Fresher</span>
+          </p>
+
+          <p class="hero-summary" id="heroSummary">
+            I am an aspiring Digital Marketer passionate about building brands, creating impactful digital experiences, and helping businesses grow in the online world.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              Get in Touch
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#add-section" class="btn btn-secondary" data-edit-only>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              Add to Portfolio
+            </a>
+            <a href="assets/Indu-Bhushan-CV.pdf" class="btn btn-ghost" id="heroCvBtn" target="_blank" rel="noopener">
+              Download CV
+            </a>
+          </div>
+
+          <div class="hero-socials" id="heroSocials">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-backdrop" aria-hidden="true"></div>
+            <div class="portrait-accent-ring" aria-hidden="true"></div>
+            <img
+              src="assets/profile.png"
+              alt="Portrait of Indu Bhushan"
+              class="portrait-img"
+              id="heroAvatar"
+            />
+            <div class="float-badge float-badge-top">
+              <span class="badge-value" id="statExperience">1+ yr</span>
+              <span class="badge-label">Techpath R&amp;D</span>
+            </div>
+            <div class="float-badge float-badge-bottom">
+              <span class="badge-value" id="statSkills">14</span>
+              <span class="badge-label">Core &amp; Tech Skills</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Metrics Strip -->
+      <div class="container">
+        <div class="metrics-strip reveal">
+          <div class="metric-item">
+            <span class="metric-num" id="metricEdu">2025–28</span>
+            <span class="metric-label">Diploma in CSE</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-num" id="metricSkills">14</span>
+            <span class="metric-label">Listed Skills</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-num" id="metricRoles">1</span>
+            <span class="metric-label">Volunteer Role</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-num" id="metricShowcase">0</span>
+            <span class="metric-label">Portfolio Items Added</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">About Me</span>
+          <h2 class="section-title">Bridging digital marketing strategy with technical curiosity</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story card reveal">
+            <p id="aboutNarrative">
+              I am an aspiring Digital Marketer passionate about building brands, creating impactful digital experiences, and helping businesses grow in the online world.
+            </p>
+            <p class="muted">
+              Currently pursuing my Diploma in Computer Science and Engineering at Ambition Institute of Technology (2025–2028), I pair practical marketing interests—paid ads, content, social media, and growth strategy—with hands-on technical skills in HTML, CSS, JavaScript, Python, and MySQL.
+            </p>
+            <div class="about-tags">
+              <span class="chip">Brand Building</span>
+              <span class="chip">Paid Media</span>
+              <span class="chip">Content Strategy</span>
+              <span class="chip">Web Foundations</span>
+            </div>
+          </div>
+
+          <div class="facts-grid reveal" id="factsGrid">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head row-between reveal">
+          <div>
+            <span class="eyebrow">Capabilities</span>
+            <h2 class="section-title">Skills &amp; Tools</h2>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" data-quick-add="skill" data-edit-only>
+            + Add Skill
+          </button>
+        </div>
+
+        <div class="filter-bar reveal" id="skillFilters" role="tablist" aria-label="Filter skills by category">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <div class="skills-grid reveal" id="skillsGrid">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head row-between reveal">
+          <div>
+            <span class="eyebrow">Background</span>
+            <h2 class="section-title">Experience &amp; Education</h2>
+          </div>
+          <div class="head-actions" data-edit-only>
+            <button type="button" class="btn btn-secondary btn-sm" data-quick-add="experience">+ Experience</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-quick-add="education">+ Education</button>
+          </div>
+        </div>
+
+        <div class="timeline-columns">
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Experience &amp; Volunteering
+            </h3>
+            <div class="timeline" id="experienceTimeline"></div>
+          </div>
+
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Education
+            </h3>
+            <div class="timeline" id="educationTimeline"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase Section (Projects, Certifications, Achievements, Posts) -->
+    <section class="section section-alt" id="showcase">
+      <div class="container">
+        <div class="section-head row-between reveal">
+          <div>
+            <span class="eyebrow">Growing Portfolio</span>
+            <h2 class="section-title">Showcase &amp; Milestones</h2>
+            <p class="section-desc">
+              A live space for future projects, marketing campaigns, certifications, achievements, and case studies.
+            </p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" data-quick-add="project" data-edit-only>
+            + Add Item
+          </button>
+        </div>
+
+        <div class="filter-bar reveal" id="showcaseTabs" role="tablist" aria-label="Showcase categories">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <div id="showcaseContainer" class="reveal">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamically Created Custom Sections -->
+    <div id="customSectionsHost"></div>
+
+    <!-- Dedicated ADD / MANAGE STUDIO SECTION -->
+    <section class="section studio-section" id="add-section" data-edit-only>
+      <div class="container">
+        <div class="section-head row-between reveal">
+          <div>
+            <span class="eyebrow">Portfolio Studio</span>
+            <h2 class="section-title">Add &amp; Manage Future Additions</h2>
+            <p class="section-desc">
+              Add new projects, certificates, experience, achievements, posts, skills, education, or entirely new custom sections. Changes update your portfolio instantly and save automatically in your browser.
+            </p>
+          </div>
+          <div class="studio-status" id="studioStatus">
+            <span class="status-dot"></span>
+            <span id="studioStatusText">Auto-saved locally</span>
+          </div>
+        </div>
+
+        <div class="studio-shell reveal">
+          <!-- Type Selector Sidebar / Bar -->
+          <aside class="studio-types" aria-label="Choose item type to add">
+            <p class="studio-label">What would you like to add?</p>
+            <div class="type-list" id="studioTypeList">
+              <!-- Rendered dynamically -->
+            </div>
+          </aside>
+
+          <!-- Dynamic Form Area -->
+          <div class="studio-workspace">
+            <div class="studio-form-header">
+              <div>
+                <h3 id="formTitle">Add a New Project</h3>
+                <p class="muted" id="formSubtitle">Showcase a website, digital marketing campaign, or GitHub repository.</p>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="cancelEditBtn" hidden>
+                Cancel Edit
+              </button>
+            </div>
+
+            <form id="studioForm" novalidate>
+              <div id="dynamicFormFields" class="form-grid"></div>
+              <div id="formFeedback" class="form-feedback" role="alert" hidden></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="submitStudioBtn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>Add to Portfolio</span>
+                </button>
+                <button type="reset" class="btn btn-ghost" id="resetFormBtn">Clear Form</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Backup & Publish Toolbar -->
+        <div class="backup-bar reveal">
+          <div class="backup-info">
+            <strong>Keep your additions safe &amp; publishable</strong>
+            <span class="muted">
+              Saved in this browser. Export a backup anytime, or download an updated <code>data.js</code> file to publish your changes live for everyone.
+            </span>
+          </div>
+          <div class="backup-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="exportJsonBtn">
+              Export JSON
+            </button>
+            <label class="btn btn-secondary btn-sm file-label">
+              Import JSON
+              <input type="file" id="importJsonInput" accept="application/json,.json" hidden />
+            </label>
+            <button type="button" class="btn btn-primary btn-sm" id="exportDataJsBtn">
+              Export data.js
+            </button>
+            <button type="button" class="btn btn-danger-ghost btn-sm" id="resetDataBtn">
+              Reset Defaults
+            </button>
+          </div>
+        </div>
+
+        <!-- Manage Existing Entries -->
+        <div class="manager-panel card reveal">
+          <div class="manager-head">
+            <div>
+              <h3>Manage All Portfolio Items</h3>
+              <p class="muted" id="managerSummary">Edit, reorder, or remove any item in your portfolio.</p>
+            </div>
+            <div class="manager-controls">
+              <input
+                type="search"
+                id="managerSearch"
+                class="input input-sm"
+                placeholder="Search items..."
+                aria-label="Search portfolio items"
+              />
+              <select id="managerFilter" class="input input-sm" aria-label="Filter items by type">
+                <option value="all">All Types</option>
+                <option value="projects">Projects</option>
+                <option value="certifications">Certifications</option>
+                <option value="achievements">Achievements</option>
+                <option value="posts">Posts / Case Studies</option>
+                <option value="experiences">Experience</option>
+                <option value="education">Education</option>
+                <option value="skills">Skills</option>
+                <option value="customSections">Custom Sections</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="managerList" class="manager-list">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Contact</span>
+          <h2 class="section-title">Let's connect and build something impactful</h2>
+          <p class="section-desc">
+            Open to digital marketing internships, freelance collaborations, entry-level opportunities, and tech projects.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal" id="contactCards">
+            <!-- Rendered dynamically -->
+          </div>
+
+          <form class="contact-form card reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <p class="muted">Fill out the details below to compose an email directly in your email app or copy the message.</p>
+
+            <div class="form-group">
+              <label for="cName">Your Name</label>
+              <input type="text" id="cName" class="input" placeholder="e.g. Priya Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Your Email</label>
+              <input type="email" id="cEmail" class="input" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject</label>
+              <input type="text" id="cSubject" class="input" placeholder="Internship opportunity / Project inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" class="input textarea" rows="4" placeholder="Tell me about the opportunity or idea..." required></textarea>
+            </div>
+
+            <div id="contactFeedback" class="form-feedback" role="alert" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                Open in Email App
+              </button>
+              <button type="button" class="btn btn-secondary" id="copyMessageBtn">
+                Copy Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Visitor Mode Exit Pill -->
+  <button type="button" class="visitor-fab" id="exitVisitorFab" hidden>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+    Show Add &amp; Edit Tools
+  </button>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footerName">Indu Bhushan</strong>
+        <p class="muted" id="footerSub">Aspiring Digital Marketer · Mughalsarai, Chandauli, U.P., India</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#add-section" data-edit-only>Add New</a>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+      <p class="footer-copy">© <span id="footerYear"></span> Indu Bhushan. Built for growth.</p>
+    </div>
+  </footer>
+
+  <!-- Custom Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="modal-card">
+      <h3 id="confirmTitle">Confirm action</h3>
+      <p id="confirmMessage" class="muted"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="confirmCancelBtn">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirmOkBtn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
